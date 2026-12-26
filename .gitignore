@@ -1,0 +1,10 @@
+Library/
+Builds/
+Temp/
+Logs/
+UserSettings/
+obj/
+bin/
+tests/**/bin/
+tests/**/obj/
+.DS_Store
